@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FootballWorld</title>
+<meta name="claude:search" content="A dark interactive map of European football: black countries with white borders, yellow roads and blue rivers, and every top-division club in every UEFA country pinned at its ground, plus second tiers in England, France, Germany, Spain and Italy. Markers use each club's colours, with Europe's top 30 clubs shown first and the rest appearing as you zoom in; click one for its ground, capacity and opening year. Search clubs, filter leagues and jump between countries.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Archivo:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" role="application" aria-label="Map of European football clubs"></div>
+<div id="load">Loading the map…</div>
+<div id="bar">
+  <h1><span style="color:#fff">Football<span>World</span></span><button id="tog" aria-expanded="true" aria-controls="bar" aria-label="Hide menu">‹</button></h1>
+  <input id="q" type="search" placeholder="Search a club, ground or town" aria-label="Search clubs" autocomplete="off">
+  <ul id="res"></ul>
+  <div id="tools"><select id="jump" aria-label="Jump to a country"><option value="">Jump to…</option></select></div>
+  <details><summary>Leagues</summary><div id="legs"></div></details>
+</div>
+<aside id="card" aria-live="polite" aria-hidden="true">
+  <button id="x" aria-label="Close club panel">×</button>
+  <div id="cbody"></div>
+</aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
